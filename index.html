@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -7,218 +8,949 @@
   <meta name="description" content="Privacy Policy for Level Up: Anime Workout RPG" />
 
   <style>
-    :root{
-      --bg:#0b1220;
-      --card:rgba(255,255,255,.06);
-      --border:rgba(255,255,255,.12);
-      --text:#e9eef7;
-      --muted:rgba(233,238,247,.72);
-      --accent:#38bdf8;
-      --accent2:#60a5fa;
+    :root {
+      --bg: #0b1220;
+      --card: rgba(255,255,255,.06);
+      --border: rgba(255,255,255,.12);
+      --text: #e9eef7;
+      --muted: rgba(233,238,247,.72);
+      --accent: #38bdf8;
+      --accent2: #60a5fa;
     }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI,
+        Roboto, Arial, sans-serif;
       background:
-        radial-gradient(1200px 600px at 20% -10%, rgba(56,189,248,.22), transparent 60%),
-        radial-gradient(1000px 600px at 120% 10%, rgba(96,165,250,.18), transparent 55%),
+        radial-gradient(1200px 600px at 20% -10%,
+          rgba(56,189,248,.22), transparent 60%),
+        radial-gradient(1000px 600px at 120% 10%,
+          rgba(96,165,250,.18), transparent 55%),
         var(--bg);
-      color:var(--text);
-      line-height:1.65;
+      color: var(--text);
+      line-height: 1.65;
+      overflow-wrap: anywhere;
     }
-    header{
-      text-align:center;
-      padding:28px 16px 12px;
+
+    header {
+      text-align: center;
+      padding: 28px 16px 12px;
     }
-    header h1{
-      margin:0;
-      font-size:clamp(22px,3.5vw,34px);
-      letter-spacing:.2px;
+
+    header h1 {
+      margin: 0;
+      font-size: clamp(22px,3.5vw,34px);
     }
-    header p{
-      margin:8px 0 0;
-      color:var(--muted);
-      font-size:14px;
+
+    header h2 {
+      color: var(--accent);
+      font-size: clamp(16px,2.5vw,22px);
+      margin: 8px 0 16px;
     }
-    .wrap{
-      max-width:920px;
-      margin:0 auto;
-      padding:14px 16px 56px;
+
+    header p {
+      color: var(--muted);
+      margin: 4px 0;
+      font-size: 14px;
     }
-    .card{
-      background:var(--card);
-      border:1px solid var(--border);
-      border-radius:16px;
-      padding:18px;
-      backdrop-filter:blur(8px);
-      box-shadow:0 12px 30px rgba(0,0,0,.35);
+
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 16px;
     }
-    .meta{
-      display:flex;
-      flex-wrap:wrap;
-      gap:10px 18px;
-      margin:10px 0 18px;
-      color:var(--muted);
-      font-size:14px;
+
+    section, nav {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 16px;
     }
-    a{color:var(--accent); text-decoration:none}
-    a:hover{text-decoration:underline}
-    h2{
-      margin:22px 0 10px;
-      font-size:18px;
-      color:var(--accent2);
+
+    section {
+      scroll-margin-top: 16px;
     }
-    p{margin:10px 0}
-    ul{margin:10px 0 10px 20px}
-    li{margin:6px 0}
-    .toc{
-      margin:8px 0 18px;
-      padding:12px;
-      border-radius:12px;
-      border:1px solid var(--border);
-      background:rgba(0,0,0,.18);
+
+    h2 {
+      color: var(--accent);
+      margin-top: 0;
+      font-size: 22px;
     }
-    .toc strong{display:block; margin-bottom:6px}
-    .toc a{display:inline-block; margin:4px 10px 4px 0; font-size:14px}
-    footer{
-      text-align:center;
-      color:var(--muted);
-      font-size:13px;
-      margin-top:16px;
-      padding-top:14px;
-      border-top:1px solid rgba(255,255,255,.10);
+
+    h3 {
+      color: var(--accent2);
+      font-size: 17px;
+      margin-top: 24px;
+      margin-bottom: 8px;
     }
-    .note{
-      padding:12px;
-      border:1px solid rgba(255,255,255,.10);
-      border-radius:12px;
-      background:rgba(0,0,0,.18);
-      color:var(--muted);
-      margin:12px 0;
-      font-size:14px;
+
+    p {
+      margin: 10px 0;
     }
-    code{
-      background:rgba(0,0,0,.22);
-      border:1px solid rgba(255,255,255,.10);
-      padding:2px 6px;
-      border-radius:8px;
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--accent2);
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    nav strong {
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .links a {
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      background: rgba(56,189,248,.08);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .highlight {
+      border-left: 3px solid var(--accent);
+      background: rgba(56,189,248,.08);
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 16px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 16px 16px 32px;
+    }
+
+    @media (max-width: 600px) {
+      section, nav {
+        padding: 16px;
+      }
+
+      main {
+        padding: 12px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
     }
   </style>
 </head>
 
 <body>
-  <header>
-    <h1>Privacy Policy</h1>
-    <p>Level Up: Anime Workout RPG</p>
-  </header>
 
-  <div class="wrap">
-    <div class="card">
+<header>
+  <h1>Privacy Policy</h1>
+  <h2>Level Up: Anime Workout RPG</h2>
 
-      <!-- DROP-IN EDITS: update meta fields + date -->
-      <div class="meta">
-        <div><strong>Last updated:</strong> October 2025</div>
-        <div><strong>Developer:</strong> MyHabitsInc (Sole Trader)</div>
-        <div><strong>Contact:</strong> <a href="mailto:myhabitsinc@gmail.com">myhabitsinc@gmail.com</a></div>
-      </div>
+  <p>Last updated: 6 December 2026</p>
 
-      <div class="toc">
-        <strong>Quick links</strong>
-        <a href="#summary">Summary</a>
-        <a href="#data">What data we store</a>
-        <a href="#ads">Ads & consent</a>
-        <a href="#billing">Subscriptions</a>
-        <a href="#sharing">Sharing</a>
-        <a href="#retention">Retention & deletion</a>
-        <a href="#children">Children</a>
-        <a href="#changes">Changes</a>
-        <a href="#contact">Contact</a>
-      </div>
+  <p>
+    Developer and Data Controller:
+    Murchadh Magee, trading as MyHabitsInc
+    (Sole Trader), Ireland
+  </p>
 
-      <h2 id="summary">Summary</h2>
-      <p>
-        This Privacy Policy explains how <strong>Level Up: Anime Workout RPG</strong> (“the App”, “we”, “our”, “us”) handles data.
-        The app is primarily <strong>offline-first</strong>. Your workout logs and progress are stored locally on your device.
-      </p>
+  <p>
+    Contact:
+    <a href="mailto:myhabitsinc@gmail.com">
+      myhabitsinc@gmail.com
+    </a>
+  </p>
+</header>
 
-      <div class="note">
-        <strong>Key point:</strong> Most game/progress data (XP, streaks, preferences) is saved locally using
-        <code>SharedPreferences</code> on your device.
-        If you uninstall the app, your local data is removed.
-      </div>
+<main>
 
-      <h2 id="data">What data we store</h2>
-      <ul>
-        <li><strong>Locally on your device:</strong> workout logs, XP, streak/HP, class selection, avatar choice, basic preferences (name/weight), and similar gameplay settings.</li>
-        <li><strong>We do not require an account</strong> and do not ask you to submit personal profile information to our servers.</li>
-      </ul>
+  <nav aria-label="Privacy policy navigation">
+    <strong>Quick links</strong>
 
-      <!-- DROP-IN EDITS: clarify personalized vs non-personalized ads and consent -->
-      <h2 id="ads">Ads, consent, and Google services</h2>
-      <p>
-        The free version may display ads using <strong>Google AdMob</strong>. Depending on your region, you may see consent options
-        (for example in the EEA/UK/CH) through Google’s consent tools.
-      </p>
-      <ul>
-        <li>Ads may be <strong>personalized or non-personalized</strong> depending on your consent and regional requirements (such as GDPR).</li>
-        <li>Ad-related data processing (including device identifiers) is handled by Google under their policies.</li>
-        <li>You can manage ad consent (where available) using the in-app “Privacy & Ads” settings.</li>
-      </ul>
-
-      <h2 id="billing">Subscriptions (Level Up Pro)</h2>
-      <p>
-        If you purchase <strong>Level Up Pro</strong>, payments are processed by <strong>Google Play Billing</strong>.
-        We do not store or process your payment card details.
-      </p>
-      <ul>
-        <li>Google manages transactions, renewals, cancellations, and refunds.</li>
-        <li>You can manage subscriptions via the Google Play Store.</li>
-      </ul>
-
-      <!-- DROP-IN EDIT: tighten wording to avoid "anonymous" claims -->
-      <h2 id="sharing">Do we share your data?</h2>
-      <p>
-        We do not sell your personal data. We do not share your locally stored workout/progress data with third parties.
-        Third-party services (such as ads and billing) may collect and process data under their own policies.
-      </p>
-
-      <h2 id="retention">Retention & deletion</h2>
-      <ul>
-        <li><strong>Reset buttons in Settings</strong> can clear your local app data (XP, streaks, logs, etc.).</li>
-        <li><strong>Uninstalling the app</strong> removes locally stored data from your device.</li>
-        <li>Advertising and consent-related data is retained according to Google’s policies.</li>
-      </ul>
-
-      <!-- DROP-IN EDITS: child-directed + ads targeting statement -->
-      <h2 id="children">Children</h2>
-      <p>
-        The app is not intended for children under 13 and is not directed to them.
-        We do not knowingly collect personal information from children under 13.
-      </p>
-      <p>
-        If you are under 18, you should have permission from a parent or guardian.
-        If you believe a child has provided personal information, contact us and we will help address it.
-      </p>
-
-      <h2 id="changes">Changes to this policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. The latest version will be posted at:
-        <a href="https://myhabitsinc-beep.github.io/levelup-privacy-policy/">https://myhabitsinc-beep.github.io/levelup-privacy-policy/</a>
-      </p>
-
-      <h2 id="contact">Contact</h2>
-      <p>
-        If you have questions, contact:
-        <br />
-        📧 <a href="mailto:myhabitsinc@gmail.com">myhabitsinc@gmail.com</a>
-      </p>
-
-      <footer>
-        © MyHabitsInc • Level Up: Anime Workout RPG
-      </footer>
-
+    <div class="links">
+      <a href="#introduction">Introduction</a>
+      <a href="#information">Information we collect</a>
+      <a href="#analytics">Usage analytics</a>
+      <a href="#usage">How we use information</a>
+      <a href="#legal">Legal bases</a>
+      <a href="#consent">Consent and withdrawal</a>
+      <a href="#retention">Data retention</a>
+      <a href="#thirdparty">Third-party services</a>
+      <a href="#transfers">International transfers</a>
+      <a href="#children">Children</a>
+      <a href="#rights">Your rights</a>
+      <a href="#security">Security</a>
+      <a href="#changes">Changes</a>
+      <a href="#contact">Contact</a>
     </div>
-  </div>
+  </nav>
+
+  <section id="introduction">
+    <h2>1. Introduction</h2>
+
+    <p>
+      Level Up: Anime Workout RPG ("the App", "we",
+      "our", "us") is a gamified fitness application
+      combining workout tracking with role-playing game
+      mechanics, character progression, levels,
+      achievements and quests.
+    </p>
+
+    <p>
+      This Privacy Policy explains what information
+      is collected, why it is collected, how it is
+      processed and the choices and rights available
+      to you.
+    </p>
+
+    <p>
+      The App does not require you to create an
+      online account.
+    </p>
+  </section>
+
+  <section id="information">
+    <h2>2. Information We Collect</h2>
+
+    <h3>A. Locally Stored App Data</h3>
+
+    <p>
+      The App stores information on your device
+      to provide its workout tracking and gameplay
+      functionality. This may include:
+    </p>
+
+    <ul>
+      <li>Workout history and exercise records.</li>
+      <li>Exercise weights, repetitions and routines.</li>
+      <li>Character names and preferences.</li>
+      <li>Experience points and character progression.</li>
+      <li>Goals, achievements and streaks.</li>
+      <li>Application settings.</li>
+    </ul>
+
+    <p>
+      Your detailed workout records and locally stored
+      profile information are not transmitted to
+      our analytics service.
+    </p>
+
+    <p>
+      Local information may be included in Android
+      device backups, depending on your device settings
+      and the App's backup configuration.
+    </p>
+
+    <h3>B. Optional Usage Analytics</h3>
+
+    <p>
+      Version 87 and later may use Google Analytics
+      for Firebase to understand how users interact
+      with the App. Analytics collection requires
+      valid consent. Further information is provided
+      in Section 3.
+    </p>
+
+    <h3>C. Advertising</h3>
+
+    <p>
+      The free version of the App uses Google AdMob
+      to display advertisements.
+    </p>
+
+    <p>
+      AdMob may process information including:
+    </p>
+
+    <ul>
+      <li>Device and advertising identifiers.</li>
+      <li>Internet Protocol (IP) addresses.</li>
+      <li>Approximate location.</li>
+      <li>Advertisement interactions.</li>
+      <li>Device and application information.</li>
+    </ul>
+
+    <p>
+      Advertising may be personalised or
+      non-personalised, depending on applicable
+      requirements and your privacy choices.
+    </p>
+
+    <p>
+      Where required, the App uses Google's User
+      Messaging Platform (UMP) to present advertising
+      privacy and consent options.
+    </p>
+
+    <p>
+      Advertising privacy preferences are managed
+      separately from optional usage analytics
+      preferences.
+    </p>
+
+    <p>
+      Further information is available in
+      <a href="https://policies.google.com/privacy">
+        Google's Privacy Policy
+      </a>.
+    </p>
+
+    <h3>D. Purchases and Subscriptions</h3>
+
+    <p>
+      Purchases and subscriptions for Level Up Pro
+      are processed through Google Play Billing.
+    </p>
+
+    <p>
+      We do not receive or store your credit card
+      or bank account details. Purchase status and
+      subscription information may be processed
+      to provide access to purchased features.
+    </p>
+
+    <p>
+      Google processes payment information in
+      accordance with its own terms and privacy
+      policies.
+    </p>
+
+    <h3>E. Notifications</h3>
+
+    <p>
+      The App may schedule reminders and other
+      notifications locally on your device.
+    </p>
+
+    <p>
+      These reminders do not require a separate
+      online account or a developer-operated
+      notification server.
+    </p>
+
+    <p>
+      You can manage notification permissions
+      through your device settings.
+    </p>
+
+    <h3>F. Diagnostic Information</h3>
+
+    <p>
+      Google Play and associated services may collect
+      installation statistics, crash information,
+      application responsiveness information and
+      other technical diagnostics.
+    </p>
+
+    <p>
+      We may use diagnostic reports made available
+      through Google Play Console to investigate
+      technical issues and improve application
+      stability.
+    </p>
+
+    <h3>G. Communications</h3>
+
+    <p>
+      If you contact us for support or to exercise
+      your privacy rights, we may process your email
+      address and any information you voluntarily
+      provide in your communication.
+    </p>
+  </section>
+
+  <section id="analytics">
+    <h2>3. Optional Usage Analytics</h2>
+
+    <div class="highlight">
+      Usage analytics is optional. You can decline
+      analytics and continue using the App without
+      losing access to its functionality.
+    </div>
+
+    <p>
+      The App uses Google Analytics for Firebase
+      to understand how users interact with the App
+      and identify opportunities to improve
+      functionality, usability and gameplay.
+    </p>
+
+    <p>
+      Analytics collection is disabled by default
+      and is enabled only with valid user consent.
+    </p>
+
+    <p>
+      If you enable analytics, information collected
+      may include:
+    </p>
+
+    <ul>
+      <li>
+        A randomly generated application instance
+        identifier.
+      </li>
+
+      <li>
+        Application version and operating system
+        information.
+      </li>
+
+      <li>
+        Country and regional location information
+        derived from your internet connection.
+      </li>
+
+      <li>
+        Screen views, session activity and
+        engagement duration.
+      </li>
+
+      <li>
+        Interactions with introductory screens
+        and tutorials.
+      </li>
+
+      <li>
+        General events indicating when workouts
+        are started, completed or cancelled.
+      </li>
+
+      <li>
+        Events indicating use of rest-day and
+        routine features.
+      </li>
+
+      <li>
+        Gameplay progression, including levels
+        and character evolution events.
+      </li>
+
+      <li>
+        In-app purchase and subscription events,
+        where supported.
+      </li>
+
+      <li>
+        General application performance and
+        lifecycle events.
+      </li>
+    </ul>
+
+    <p>
+      Our custom analytics events are designed not
+      to transmit your name, email address, detailed
+      exercise records, exercise weights, repetitions,
+      medical information, injuries, body measurements
+      or personal workout notes.
+    </p>
+
+    <p>
+      We configure the analytics service to disable
+      collection of the Android Advertising ID for
+      analytics purposes.
+    </p>
+
+    <p>
+      We also disable Google Signals, granular
+      location and device data collection, analytics
+      advertising personalisation and optional
+      account-level data sharing with Google.
+    </p>
+
+    <p>
+      Analytics information is pseudonymous rather
+      than necessarily anonymous.
+    </p>
+
+    <p>
+      Further information:
+      <a href="https://firebase.google.com/support/privacy">
+        Firebase Privacy and Security
+      </a>.
+    </p>
+  </section>
+
+  <section id="usage">
+    <h2>4. How We Use Information</h2>
+
+    <p>
+      Information is processed for the following
+      purposes:
+    </p>
+
+    <ul>
+      <li>
+        Providing workout tracking and gameplay
+        functionality.
+      </li>
+
+      <li>
+        Maintaining user preferences and application
+        progress.
+      </li>
+
+      <li>
+        Providing and verifying purchased features
+        and subscriptions.
+      </li>
+
+      <li>
+        Delivering and measuring advertisements.
+      </li>
+
+      <li>
+        Identifying technical problems and improving
+        application reliability.
+      </li>
+
+      <li>
+        Understanding how users interact with the App,
+        where analytics consent has been provided.
+      </li>
+
+      <li>
+        Improving onboarding, workout engagement,
+        gameplay progression and user experience.
+      </li>
+
+      <li>
+        Responding to support requests and complying
+        with legal obligations.
+      </li>
+    </ul>
+
+    <p>
+      We do not sell your personal information.
+    </p>
+  </section>
+
+  <section id="legal">
+    <h2>5. Legal Bases for Processing</h2>
+
+    <p>
+      Where the General Data Protection Regulation
+      (GDPR) applies, we rely on the following legal
+      bases, as appropriate:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Consent:</strong>
+        Optional usage analytics and advertising-related
+        processing where consent is required.
+      </li>
+
+      <li>
+        <strong>Performance of a contract:</strong>
+        Processing necessary to provide requested
+        application functionality, subscriptions
+        and purchased features.
+      </li>
+
+      <li>
+        <strong>Legitimate interests:</strong>
+        Maintaining application security,
+        investigating technical problems and
+        providing support, where these interests
+        do not override your rights and freedoms.
+      </li>
+
+      <li>
+        <strong>Legal obligations:</strong>
+        Processing necessary to comply with
+        applicable legal and regulatory requirements.
+      </li>
+    </ul>
+
+    <p>
+      Providing consent for optional usage analytics
+      is not a condition of using the App.
+    </p>
+  </section>
+
+  <section id="consent">
+    <h2>6. Analytics Consent and Withdrawal</h2>
+
+    <p>
+      You may choose whether to enable optional
+      usage analytics.
+    </p>
+
+    <p>
+      You may refuse analytics collection without
+      losing access to workout tracking, gameplay
+      or other application functionality.
+    </p>
+
+    <p>
+      You may withdraw your consent at any time
+      using the analytics privacy controls in the
+      App's Settings screen.
+    </p>
+
+    <p>
+      Withdrawing consent stops further analytics
+      collection. It does not automatically erase
+      information previously collected or affect
+      the lawfulness of processing that occurred
+      before withdrawal.
+    </p>
+
+    <p>
+      You may contact us to request deletion of
+      previously collected analytics information.
+      Where reasonably possible, we will assist
+      in identifying and deleting information
+      associated with your application instance.
+    </p>
+
+    <p>
+      Advertising consent is managed separately
+      through the relevant advertising privacy
+      controls.
+    </p>
+  </section>
+
+  <section id="retention">
+    <h2>7. Data Retention</h2>
+
+    <p>
+      Information stored locally remains on your
+      device until it is deleted, application storage
+      is cleared, or the App is uninstalled.
+      Information may remain in device backups
+      according to your Android backup settings.
+    </p>
+
+    <p>
+      Google Analytics user-level and event-level
+      data retention is configured to two months.
+    </p>
+
+    <p>
+      Aggregated statistical reports may be
+      retained for longer periods.
+    </p>
+
+    <p>
+      Advertising, billing and diagnostic information
+      is retained according to the applicable Google
+      service policies and legal requirements.
+    </p>
+
+    <p>
+      Information received through support
+      communications is retained only for as long
+      as reasonably necessary to address the request
+      or comply with applicable obligations.
+    </p>
+  </section>
+
+  <section id="thirdparty">
+    <h2>8. Third-Party Services</h2>
+
+    <p>
+      The App uses Google services to provide
+      certain functionality:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Google Analytics for Firebase:</strong>
+        Optional application usage analytics.
+      </li>
+
+      <li>
+        <strong>Google AdMob:</strong>
+        Advertising services.
+      </li>
+
+      <li>
+        <strong>Google User Messaging Platform:</strong>
+        Advertising privacy and consent management.
+      </li>
+
+      <li>
+        <strong>Google Play Billing:</strong>
+        Purchases and subscriptions.
+      </li>
+
+      <li>
+        <strong>Google Play Services and
+        Google Play Console:</strong>
+        Application distribution and technical
+        diagnostics.
+      </li>
+    </ul>
+
+    <p>
+      Google processes analytics information on our
+      behalf under applicable data processing terms.
+      For certain other services, Google may act
+      as an independent data controller.
+    </p>
+
+    <p>Further information:</p>
+
+    <ul>
+      <li>
+        <a href="https://policies.google.com/privacy">
+          Google Privacy Policy
+        </a>
+      </li>
+
+      <li>
+        <a href="https://firebase.google.com/support/privacy">
+          Firebase Privacy and Security
+        </a>
+      </li>
+
+      <li>
+        <a href="https://play.google.com/about/play-terms/">
+          Google Play Terms
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section id="transfers">
+    <h2>9. International Data Transfers</h2>
+
+    <p>
+      Information processed through Google services
+      may be transferred to or processed in countries
+      outside the European Economic Area, including
+      the United States.
+    </p>
+
+    <p>
+      Where required, these transfers are subject
+      to applicable data protection safeguards,
+      including recognised adequacy mechanisms and
+      Standard Contractual Clauses.
+    </p>
+
+    <p>
+      Further information regarding Google's
+      international data transfer arrangements
+      is available at:
+    </p>
+
+    <p>
+      <a href="https://business.safety.google/adsdatatransfers/">
+        Google International Data Transfer Information
+      </a>
+    </p>
+
+    <p>
+      You may contact us for further information
+      about the safeguards applicable to your
+      information.
+    </p>
+  </section>
+
+  <section id="children">
+    <h2>10. Children's Privacy</h2>
+
+    <p>
+      The App is intended for users aged 13 and
+      older and is not directed towards children
+      under 13.
+    </p>
+
+    <p>
+      Optional usage analytics is restricted to
+      users aged 16 and older who are legally able
+      to provide their own consent under applicable
+      law.
+    </p>
+
+    <p>
+      We do not knowingly collect optional analytics
+      information from users who are below the
+      applicable age of digital consent.
+    </p>
+
+    <p>
+      Users who are not eligible to consent to
+      analytics may continue using the App without
+      enabling analytics.
+    </p>
+
+    <p>
+      If you are a parent or guardian and believe
+      that information relating to your child has
+      been collected inappropriately, please contact
+      us so that we can investigate and take
+      appropriate action.
+    </p>
+  </section>
+
+  <section id="rights">
+    <h2>11. Your Data Protection Rights</h2>
+
+    <p>
+      Depending on applicable data protection law,
+      you may have the right to:
+    </p>
+
+    <ul>
+      <li>Access personal data held about you.</li>
+      <li>Request correction of inaccurate data.</li>
+      <li>Request deletion of personal data.</li>
+      <li>Request restriction of processing.</li>
+      <li>Object to certain types of processing.</li>
+      <li>Request portability of eligible data.</li>
+      <li>Withdraw consent at any time.</li>
+      <li>
+        Lodge a complaint with a data protection
+        supervisory authority.
+      </li>
+    </ul>
+
+    <p>
+      As the App does not require an online account,
+      we may not be able to directly associate
+      certain information with your identity.
+      We may request additional information reasonably
+      necessary to identify relevant records and
+      process your request.
+    </p>
+
+    <p>
+      To exercise your rights, contact:
+      <a href="mailto:myhabitsinc@gmail.com">
+        myhabitsinc@gmail.com
+      </a>.
+    </p>
+
+    <p>
+      You may also contact the Irish Data Protection
+      Commission at:
+      <a href="https://www.dataprotection.ie/">
+        www.dataprotection.ie
+      </a>.
+    </p>
+  </section>
+
+  <section id="security">
+    <h2>12. Data Security</h2>
+
+    <p>
+      We take reasonable technical and organisational
+      measures to protect information against
+      unauthorised access, alteration, disclosure
+      or loss.
+    </p>
+
+    <p>
+      Analytics information transmitted through
+      the Firebase Analytics SDK is encrypted
+      in transit.
+    </p>
+
+    <p>
+      No electronic system can guarantee absolute
+      security.
+    </p>
+  </section>
+
+  <section id="changes">
+    <h2>13. Changes to This Privacy Policy</h2>
+
+    <p>
+      We may update this Privacy Policy to reflect
+      changes in application functionality, data
+      processing practices or legal requirements.
+    </p>
+
+    <p>
+      Where required, we will notify users of
+      material changes and request renewed consent.
+    </p>
+
+    <p>
+      The latest version of this Privacy Policy
+      is available at:
+    </p>
+
+    <p>
+      <a href="https://myhabitsinc-beep.github.io/levelup-privacy-policy/">
+        Level Up RPG Privacy Policy
+      </a>
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>14. Contact Us</h2>
+
+    <p>
+      For privacy questions, support requests or
+      requests relating to your data protection
+      rights, please contact:
+    </p>
+
+    <p>
+      <strong>Murchadh Magee</strong>
+    </p>
+
+    <p>Trading as MyHabitsInc</p>
+    <p>Ireland</p>
+
+    <p>
+      Email:
+      <a href="mailto:myhabitsinc@gmail.com">
+        myhabitsinc@gmail.com
+      </a>
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 MyHabitsInc &bull;
+  Level Up: Anime Workout RPG
+</footer>
+
 </body>
 </html>
